@@ -1,0 +1,24 @@
+---
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+    cooldown:
+      default-days: 7
+      exclude:
+        - BitGo/*
+
+  - package-ecosystem: github-actions
+    directory: /semantic-release
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+    cooldown:
+      default-days: 7
+      exclude:
+        - BitGo/*
